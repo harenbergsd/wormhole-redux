@@ -298,33 +298,33 @@ public class WormholeModel extends Model
     
     public void keyPressed(final KeyEvent keyEvent) {
         final int keyCode = keyEvent.getKeyCode();
-        if (keyCode == 38 || keyCode == 73 || keyCode == 101) {
+        if (keyCode == KeyEvent.VK_UP || keyCode == KeyEvent.VK_W || keyCode == KeyEvent.VK_I || keyCode == KeyEvent.VK_NUMPAD8) {
             ++this.up;
             return;
         }
-        if (keyCode == 39 || keyCode == 76 || keyCode == 102) {
+        if (keyCode == KeyEvent.VK_RIGHT || keyCode == KeyEvent.VK_D || keyCode == KeyEvent.VK_L || keyCode == KeyEvent.VK_NUMPAD6) {
             ++this.right;
             return;
         }
-        if (keyCode == 37 || keyCode == 74 || keyCode == 100) {
+        if (keyCode == KeyEvent.VK_LEFT || keyCode == KeyEvent.VK_A || keyCode == KeyEvent.VK_J || keyCode == KeyEvent.VK_NUMPAD4) {
             ++this.left;
             return;
         }
-        if (keyCode == 32 || keyCode == 96) {
+        if  (keyCode == KeyEvent.VK_SPACE || keyCode == KeyEvent.VK_NUMPAD0) {
             ++this.fire;
             return;
         }
-        if (keyCode == 70 || keyCode == 99) {
+        if (keyCode == KeyEvent.VK_F || keyCode == KeyEvent.VK_NUMPAD3) {
             ++this.secondaryFire;
             return;
         }
-        if (keyCode == 68) {
+        if (keyCode == KeyEvent.VK_R) {
             ++this.tertiaryFire;
             return;
         }
-        if (keyCode == 81) {
+        if (keyCode == KeyEvent.VK_Q) {
             this.m_player.shouldRemoveSelf = true;
-        }
+        }  
     }
     
     public void mouseReleased(final MouseEvent mouseEvent) {
@@ -1101,27 +1101,27 @@ public class WormholeModel extends Model
     
     public void keyReleased(final KeyEvent keyEvent) {
         final int keyCode = keyEvent.getKeyCode();
-        if (keyCode == 38 || keyCode == 73 || keyCode == 101) {
+        if (keyCode == KeyEvent.VK_UP || keyCode == KeyEvent.VK_W || keyCode == KeyEvent.VK_I || keyCode == KeyEvent.VK_NUMPAD8) {
             this.up = 0;
             return;
         }
-        if (keyCode == 39 || keyCode == 76 || keyCode == 102) {
+        if (keyCode == KeyEvent.VK_RIGHT || keyCode == KeyEvent.VK_D || keyCode == KeyEvent.VK_L || keyCode == KeyEvent.VK_NUMPAD6) {
             this.right = 0;
             return;
         }
-        if (keyCode == 37 || keyCode == 74 || keyCode == 100) {
+        if (keyCode == KeyEvent.VK_LEFT || keyCode == KeyEvent.VK_A || keyCode == KeyEvent.VK_J || keyCode == KeyEvent.VK_NUMPAD4) {
             this.left = 0;
             return;
         }
-        if (keyCode == 32 || keyCode == 96) {
+        if (keyCode == KeyEvent.VK_SPACE || keyCode == KeyEvent.VK_NUMPAD0) {
             this.fire = 0;
             return;
         }
-        if (keyCode == 70 || keyCode == 99) {
+        if (keyCode == KeyEvent.VK_F || keyCode == KeyEvent.VK_NUMPAD3) {
             this.secondaryFire = 0;
             return;
         }
-        if (keyCode == 68) {
+        if (keyCode == KeyEvent.VK_R) {
             this.tertiaryFire = 0;
         }
     }
